@@ -32,6 +32,7 @@ lang: en
 1. Yasunari Suzuki, Keisuke Fujii, Masato Koashi, “Efficient simulation of quantum error correction under coherent error based on non-unitary free-fermionic formalism”, Physical Review Letters 119, 190503 (2017)
 
 ## Original paper (Peer-reviewed conference)
+1. Takefumi Miyoshi, Yasunari Suzuki, Yasunori Osana, Toshi Sumida, Jan-Erik R. Wichmann, Kentaro Sano, "Measurement Frame Format: A Lightweight Ethernet-Based Communication Format for FTQC", IEEE 45th International Conference on Consumer Electronics (ICCE2027), Accepted (2026)
 1. Wang Liao, Rei Tokami, Yasunari Suzuki, "KOVAL-Q: An EDA Kernel for Optimizing and Verifying Lattice Surgery Primitives with Arbitrary Surface-code Encoded Logical Qubits", 2027 IEEE International Symposium on High-Performance Computer Architecture (HPCA), Accepted (2026)
 1. Shota Ikari, Yuga Hirai, Yasunari Suzuki, Hiroshi Nakamura, Yosuke Ueno, "PACE: Enabling Fast Transversal CNOTs through Decoder-Aware Co-Design on Surface Code", 2027 IEEE International Symposium on High-Performance Computer Architecture (HPCA), Accepted (2026)
 1. Yosuke Ueno, Shinichi Sunami, Toshihide Hinokuma, Yasunari Suzuki, Akihisa Goban, Hayata Yamasaki, Teruo Tanimoto, Ilkwon Byun, "NAQsim: Full-Stack Architecture Simulation Framework for Fast and Space-Efficient Neutral Atom Quantum Computing", the 59th IEEE/ACM International Symposium on Microarchitecture (MICRO), Accepted (2026)
@@ -51,6 +52,7 @@ lang: en
 1. Yosuke Ueno, Masaaki Kondo, Masamitsu Tanaka, Yasunari Suzuki, Yutaka Tabuchi, "QECOOL: On-Line Quantum Error Correction with a Superconducting Decoder for Surface Code," 2021 58th ACM/IEEE Design Automation Conference (DAC), pp. 451-456 (2021)
 
 ## Preprint
+1. Nilton F. G. Filho, Kazuhisa Ogawa, Toshi Sumida, Ryutaro Ohira, Koichiro Ban, Akinori Machino, Yuto Ikegai, Takafumi Miyanaga, Hidehisa Shiomi, Yasunari Suzuki, Yutaka Tabuchi, Shuhei Tamate, Makoto Negoro, "Dual-target simultaneous cross-resonance in fixed-frequency transmons", arxiv preprint arxiv:2612.38518 (2026)
 1. Junjie Luo, Yasunari Suzuki, "A Testing Method for Detector Error Models in Quantum Error Correction Compilers", arxiv preprint arxiv:2611.20501 (2026)
 1. Akinori Machino, Kazuhisa Ogawa, Takefumi Miyoshi, Hidehisa Shiomi, Shinichi Morisaka, Ryo Matsuda, Nilton F. G. Filho, Koichiro Ban, Takafumi Miyanaga, Keisuke Koike, Ryutaro Ohira, Toshi Sumida, Yoshinori Kurimoto, Yuuya Sugita, Yosuke Ito, Yasunari Suzuki, Peter A. Spring, Shiyu Wang, Hiroto Mukai, Arvind Mamgain, Shuhei Tamate, Yutaka Tabuchi, Yasunobu Nakamura, Makoto Negoro, "Benchmarking superconducting quantum processors with percolating entanglement quality", arxiv preprint arxiv:2611.17941 (2026)
 1. Shangzhou Xia, Junjie Luo, Qichen Wang, Yasunari Suzuki, Jianjun Zhao, "Structure-Aware Quantum Circuit Equivalence Checking via Sparse Pauli Propagation", arxiv preprint arxiv:2611.15080 (2026)

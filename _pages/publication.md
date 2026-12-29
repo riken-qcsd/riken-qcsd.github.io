@@ -51,6 +51,7 @@ lang: ja
 1. Yosuke Ueno, Masaaki Kondo, Masamitsu Tanaka, Yasunari Suzuki, Yutaka Tabuchi, "QECOOL: On-Line Quantum Error Correction with a Superconducting Decoder for Surface Code," 2021 58th ACM/IEEE Design Automation Conference (DAC), pp. 451-456 (2021)
 
 ## プレプリント
+1. Yuga Hirai, Yasunari Suzuki, "Inter-Module Surface-Code Communication at Full Distance with d Noisy Links and d/2 Rounds", arxiv preprint arxiv:2612.42235 (2026)
 1. Nilton F. G. Filho, Kazuhisa Ogawa, Toshi Sumida, Ryutaro Ohira, Koichiro Ban, Akinori Machino, Yuto Ikegai, Takafumi Miyanaga, Hidehisa Shiomi, Yasunari Suzuki, Yutaka Tabuchi, Shuhei Tamate, Makoto Negoro, "Dual-target simultaneous cross-resonance in fixed-frequency transmons", arxiv preprint arxiv:2612.38518 (2026)
 1. Junjie Luo, Yasunari Suzuki, "A Testing Method for Detector Error Models in Quantum Error Correction Compilers", arxiv preprint arxiv:2611.20501 (2026)
 1. Akinori Machino, Kazuhisa Ogawa, Takefumi Miyoshi, Hidehisa Shiomi, Shinichi Morisaka, Ryo Matsuda, Nilton F. G. Filho, Koichiro Ban, Takafumi Miyanaga, Keisuke Koike, Ryutaro Ohira, Toshi Sumida, Yoshinori Kurimoto, Yuuya Sugita, Yosuke Ito, Yasunari Suzuki, Peter A. Spring, Shiyu Wang, Hiroto Mukai, Arvind Mamgain, Shuhei Tamate, Yutaka Tabuchi, Yasunobu Nakamura, Makoto Negoro, "Benchmarking superconducting quantum processors with percolating entanglement quality", arxiv preprint arxiv:2611.17941 (2026)

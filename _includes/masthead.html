@@ -3,8 +3,10 @@
 {% assign nav = site.data.navigation.main %}
 {% if page.lang == 'en' %}
   {% assign nav = site.data.navigation_en.main %}
+  {% assign home_url = '/en/' %}
   {% assign alternate_url = page.url | remove_first: '/en' %}
 {% else %}
+  {% assign home_url = '/' %}
   {% assign alternate_url = page.url | prepend: '/en' %}
 {% endif %}
 {% assign translation = site.pages | where: 'url', alternate_url | first %}
@@ -14,9 +16,9 @@
     <div class="masthead__menu">
       <nav id="site-nav" class="greedy-nav">
         {% unless logo_path == empty %}
-          <a class="site-logo" href="{{ '/' | relative_url }}"><img src="{{ logo_path | relative_url }}" alt="{{ site.masthead_title | default: site.title }}"></a>
+          <a class="site-logo" href="{{ home_url | relative_url }}"><img src="{{ logo_path | relative_url }}" alt="{{ site.masthead_title | default: site.title }}"></a>
         {% endunless %}
-        <a class="site-title" href="{{ '/' | relative_url }}">
+        <a class="site-title" href="{{ home_url | relative_url }}">
           {{ site.masthead_title | default: site.title | escape_once | strip }}
           {% if site.subtitle %}<span class="site-subtitle">{{ site.subtitle | escape_once | strip }}</span>{% endif %}
         </a>
@@ -31,6 +33,8 @@
                 href="{{ link_url | relative_url }}"
                 {% if link.lang %}
                   lang="{{ link.lang }}" hreflang="{{ link.lang }}" data-turbo="false"
+                {% elsif link_url == page.url %}
+                  aria-current="page"
                 {% endif %}
                 {% if link.description %} title="{{ link.description }}"{% endif %}
                 {% if link.target %} target="{{ link.target }}"{% endif %}

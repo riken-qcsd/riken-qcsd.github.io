@@ -4,7 +4,7 @@ permalink: /member/ysuzuki/
 lang: ja
 ---
 
-![alt text](/assets/images/ysuzuki.jpg){: .align-right width="25%"}
+![鈴木泰成](/assets/images/ysuzuki.jpg){: .align-right width="25%"}
 
 ## 現所属
 - 理化学研究所 量子コンピュータ研究センター 量子計算機システムデザイン研究チーム チームディレクター

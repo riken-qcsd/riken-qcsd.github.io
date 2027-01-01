@@ -4,7 +4,7 @@ permalink: /member/yueno/
 lang: ja
 ---
 
-![alt text](/assets/images/yueno.jpg){: .align-right width="25%"}
+![上野洋典](/assets/images/yueno.jpg){: .align-right width="25%"}
 
 ## 現所属
 

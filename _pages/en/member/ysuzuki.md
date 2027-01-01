@@ -4,7 +4,7 @@ permalink: /en/member/ysuzuki/
 lang: en
 ---
 
-![alt text](/assets/images/ysuzuki.jpg){: .align-right width="25%"}
+![Yasunari Suzuki](/assets/images/ysuzuki.jpg){: .align-right width="25%"}
 
 ## Current Positions
 

@@ -4,7 +4,7 @@ permalink: /member/jluo/
 lang: ja
 ---
 
-![alt text](/assets/images/jluo.jpg){: .align-right width="25%"}
+![羅俊傑](/assets/images/jluo.jpg){: .align-right width="25%"}
 
 ## 現所属
 - 理化学研究所 量子コンピュータ研究センター 量子計算機システムデザイン研究チーム 特別研究員

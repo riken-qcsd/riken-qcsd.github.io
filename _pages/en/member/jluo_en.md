@@ -4,7 +4,7 @@ permalink: /en/member/jluo/
 lang: en
 ---
 
-![alt text](/assets/images/jluo.jpg){: .align-right width="25%"}
+![Junjie Luo](/assets/images/jluo.jpg){: .align-right width="25%"}
 
 ## Current Positions
 

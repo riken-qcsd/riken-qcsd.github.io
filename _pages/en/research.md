@@ -14,7 +14,7 @@ The design and interfaces of modern computers are meticulously engineered to han
 
 ### Examples of past research
 - **Implementation of error estimation mechanisms:** We designed circuits for real-time quantum error estimation and evaluated their performance.  
-  [DAC2021](https://arxiv.org/abs/2103.14209) [HPCA2022](https://ieeexplore.ieee.org/document/9773181) [VLSISymp2024](https://ieeexplore.ieee.org/document/10185351)
+  [DAC2021](https://arxiv.org/abs/2103.14209) [HPCA2022](https://ieeexplore.ieee.org/document/9773181) [VLSISymp2023](https://ieeexplore.ieee.org/document/10185351)
 - **Design of error estimation mechanisms:** We proposed methods to perform quantum error correction faster and with higher accuracy.  
   [PRR2020](https://arxiv.org/abs/1801.04377) [arxiv2025](https://arxiv.org/abs/2509.01892) [arxiv2025](https://arxiv.org/abs/2508.07913)
 - **Resource estimation and bottleneck analysis:** We predicted quantum computer execution time and, based on that, identified bottlenecks and optimized system designs.  
@@ -58,7 +58,7 @@ To realize quantum computers, a variety of quantum devices, such as superconduct
 - **Evaluating the impact of coherent errors:** We proposed an efficient method to evaluate the impact of coherent rotation errors on qubits.  
   [PRL2017](https://arxiv.org/abs/1703.03671)
 - **Mitigating loss errors:** Using information available when loss-type errors occur (e.g., in photonic systems), we improved the accuracy and speed of error estimation.  
-  [arxiv2025](https://arxiv.org/abs/2509.08408)
+  [arxiv2025](https://arxiv.org/abs/2503.11500)
 
 ## System and Software Development
 

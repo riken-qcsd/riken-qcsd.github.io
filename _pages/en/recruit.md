@@ -8,7 +8,7 @@ The Quantum Computer System Design Research Team is recruiting motivated researc
 
 ## Open Positions for PhD Students and Postdoctoral Researchers
 
-RIKEN recruits researchers who have recently obtained a Ph.D., or who expect to obtain one soon, as Special Postdoctoral Researchers (SPDR). In addition to a salary, SPDR positions include an individual research budget. If you are interested in pursuing a research career, please consider this opportunity. For details, please see the [SPDR program page](https://www.riken.jp/en/careers/programs/spdr/index.html).If you plan to apply and would like to join our team, please contact Yasunari Suzuki in advance.
+RIKEN recruits researchers who have recently obtained a Ph.D., or who expect to obtain one soon, as Special Postdoctoral Researchers (SPDR). In addition to a salary, SPDR positions include an individual research budget. If you are interested in pursuing a research career, please consider this opportunity. For details, please see the [SPDR program page](https://www.riken.jp/en/careers/programs/spdr/index.html). If you plan to apply and would like to join our team, please contact Yasunari Suzuki in advance.
 
 ## Positions for Students
 

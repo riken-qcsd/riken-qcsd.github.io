@@ -5,7 +5,7 @@ lang: en
 ---
 
 Our team works on themes such as those listed below. We are also interested in a wide range of topics that may fall outside these categories, as long as they can contribute to the development of practical quantum computers.
-For a complete list of papers and talks, please see [Publications](../publication/). For information to students, please refer to the [For Students](../student/) page.
+For a complete list of papers and talks, see [Publications](../publication/). For examples of student projects, see [For Students](../student/).
 
 ## Computer Architecture
 
@@ -16,15 +16,15 @@ The design and interfaces of modern computers are meticulously engineered to han
 - **Implementation of error estimation mechanisms:** We designed circuits for real-time quantum error estimation and evaluated their performance.  
   [DAC2021](https://arxiv.org/abs/2103.14209) [HPCA2022](https://ieeexplore.ieee.org/document/9773181) [VLSISymp2023](https://ieeexplore.ieee.org/document/10185351)
 - **Design of error estimation mechanisms:** We proposed methods to perform quantum error correction faster and with higher accuracy.  
-  [PRR2020](https://arxiv.org/abs/1801.04377) [arxiv2025](https://arxiv.org/abs/2509.01892) [arxiv2025](https://arxiv.org/abs/2508.07913)
+  [PRR2020](https://arxiv.org/abs/1801.04377) [arXiv:2509.01892](https://arxiv.org/abs/2509.01892) [arXiv:2508.07913](https://arxiv.org/abs/2508.07913)
 - **Resource estimation and bottleneck analysis:** We predicted quantum computer execution time and, based on that, identified bottlenecks and optimized system designs.  
-  [npjQI2024](https://arxiv.org/abs/2210.14109) [arxiv2024](https://arxiv.org/abs/2411.17519)
+  [npjQI2024](https://arxiv.org/abs/2210.14109) [arXiv:2411.17519](https://arxiv.org/abs/2411.17519)
 - **Load/store design:** We separated memory and processors in a quantum computer, proposed a highly general instruction set, and realized memory regions with high efficiency.  
   [HPCA2025](https://arxiv.org/abs/2412.20486)
 - **Interconnects:** For two-dimensional qubit arrays, we designed mechanisms to build reliable communication on top of noisy, high-error-rate links.  
   [PRR2026](https://arxiv.org/abs/2503.14894)
 - **Distributed networks:** We proposed techniques to appropriately multiplex entanglement generation and hide communication latency off the critical path.  
-  [arxiv2026](https://arxiv.org/abs/2601.09374)
+  [arXiv:2601.09374](https://arxiv.org/abs/2601.09374)
 
 ## Programming and Compilation
 
@@ -33,7 +33,7 @@ Existing quantum programs are often described in low-level representations such 
 
 ### Examples of past research
 - **Decomposing large instructions:** We proposed a framework to decompose abstract program instructions into fault-tolerant primitive operations executable on real devices, enabling efficient execution.  
-  [arxiv2024](https://arxiv.org/abs/2401.15829)
+  [arXiv:2401.15829](https://arxiv.org/abs/2401.15829)
 - **Error-aware optimization:** By running multiple programs and applying statistical processing, we reduce T-gates and lower error-estimation failure rates without modifying the hardware.  
   [PRXQ2022](https://arxiv.org/abs/2010.03887) [npjQI2025](https://arxiv.org/abs/2405.15565)
 - **Program verification:** We proposed fast methods to verify that logical instructions on fault-tolerant quantum computers can still be executed safely after hardware mapping.  
@@ -58,7 +58,7 @@ To realize quantum computers, a variety of quantum devices, such as superconduct
 - **Evaluating the impact of coherent errors:** We proposed an efficient method to evaluate the impact of coherent rotation errors on qubits.  
   [PRL2017](https://arxiv.org/abs/1703.03671)
 - **Mitigating loss errors:** Using information available when loss-type errors occur (e.g., in photonic systems), we improved the accuracy and speed of error estimation.  
-  [arxiv2025](https://arxiv.org/abs/2503.11500)
+  [arXiv:2503.11500](https://arxiv.org/abs/2503.11500)
 
 ## System and Software Development
 
@@ -67,7 +67,7 @@ Developing and operating quantum computers requires a diverse set of software to
 
 ### Examples of our efforts
 - **Quantum circuit simulator:** We developed Qulacs, a high-performance quantum circuit simulator. We implemented SIMD-based optimizations for major gates, added support for general operations needed in research (such as completely positive maps and instruments), and accelerated execution via gate synthesis at various levels.  
-  [Quantum2021](https://arxiv.org/abs/2011.13524) [github](https://github.com/qulacs/qulacs)
+  [Quantum2021](https://arxiv.org/abs/2011.13524) [Qulacs on GitHub](https://github.com/qulacs/qulacs)
 - **Superconducting-qubit measurement tools:** For superconducting-qubit experiments, we separated an abstract layer (e.g., quantum circuits and Hamiltonian dynamics) from the analog control-instrument layer (e.g., local oscillators and arbitrary waveform generators) and built infrastructure enabling versatile measurements. We also developed software for automated qubit calibration.  
-  [release](https://www.riken.jp/pr/news/2023/20231005_1/index.html)
-- **Toolchain for fault-tolerant quantum computing:** We built a compiler that describes programs using a compact intermediate representation inspired by LLVM and translates them into an instruction set for fault-tolerant quantum computing. We also developed a profiler to predict program execution time and a visualizer to show runtime memory usage.
+  [RIKEN names its superconducting quantum computer “A” (in Japanese)](https://www.riken.jp/pr/news/2023/20231005_1/index.html) [mt_rebuild on GitHub](https://github.com/ysuzuki-qc/mt_rebuild/)
+- **Toolchain for fault-tolerant quantum computing:** We developed [Quration](https://github.com/quration/quration), a toolchain for writing and evaluating programs for fault-tolerant quantum computers. Its compiler translates programs written in a compact, LLVM-inspired intermediate representation into machine instructions. Quration also includes a profiler that predicts execution time and a visualizer that shows memory usage during execution.

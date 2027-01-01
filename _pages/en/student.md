@@ -1,5 +1,5 @@
 ---
-title: "For student"
+title: "For Students"
 permalink: /en/student/
 lang: en
 ---

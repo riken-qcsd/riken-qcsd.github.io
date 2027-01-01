@@ -1,5 +1,5 @@
 ---
-title: "Member"
+title: "Members"
 permalink: /en/member/
 lang: en
 ---

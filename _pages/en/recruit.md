@@ -1,5 +1,5 @@
 ---
-title: "Recruit"
+title: "Recruitment"
 permalink: /en/recruit/
 lang: en
 ---

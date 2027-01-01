@@ -13,6 +13,11 @@ html {
                "Source Code Pro", Menlo, Monaco,
                "Courier New", monospace;
 }
+@media (min-width: 80em) {
+  html[lang="en"] .greedy-nav .visible-links a {
+    margin-inline: 0.65rem;
+  }
+}
 .page__content {
   font-family:
     "Noto Sans JP",

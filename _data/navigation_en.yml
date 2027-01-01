@@ -1,16 +1,16 @@
 main:
-  - title: "jp"
+  - title: "日本語"
     lang: ja
     url: /
-  - title: "Top"
+  - title: "Home"
     url: /en/
   - title: "Research"
     url: /en/research/
-  - title: "Member"
+  - title: "Members"
     url: /en/member/
-  - title: "Publication"
+  - title: "Publications"
     url: /en/publication/
-  - title: "Recruit"
+  - title: "Recruitment"
     url: /en/recruit/
-  - title: "For student"
+  - title: "For Students"
     url: /en/student/

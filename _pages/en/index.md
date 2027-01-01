@@ -5,7 +5,7 @@ permalink: /en/
 lang: en
 ---
 
-The Quantum Computer System Design Research Team was established in 2025 at the RIKEN Center for Quantum Computing (RQC).
+The Quantum Computer System Design Research Team was established in 2025 at the RIKEN Center for Quantum Computing (RQC). Our team director, Yasunari Suzuki, also heads a laboratory in the Department of Applied Physics at the University of Tokyo’s Graduate School of Engineering.
 
 Our team conducts research and development on computer systems and software to realize practical and reliable quantum computers, so-called fault-tolerant quantum computers (FTQC). In particular, we explore design methodologies for efficient and highly scalable quantum computers from the perspectives of modern computer science and software engineering, with an emphasis on translating complex and highly abstract theories and tasks into concrete designs and implementations. We also work closely with teams across various quantum-computing development projects to advance toward practical-scale fault-tolerant quantum computers.
 

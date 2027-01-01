@@ -24,7 +24,7 @@ Below are examples of research projects we have supervised or carried out with s
 - Reproducing large-scale continuous-variable photonic quantum computing by combining small-scale photonic quantum computations: [QIT48](https://ken.ieice.org/ken/paper/20230530qCux/) (2023)
 - Efficient execution by decomposing complex quantum-computing subroutines into products of smaller operations: [QIT48](https://ken.ieice.org/ken/paper/20230530VCuZ/) (2023)
 - Reducing instruction scheduling to a 3D pathfinding problem and solving it as a graph problem: [QS8](https://ipsj.ixsq.nii.ac.jp/records/225055) (2023) **Student Encouragement Award**
-- Accelerating error estimation by roughly identifying likely error locations in advance: [QS17](https://ipsj.ixsq.nii.ac.jp/records/2008062) **Student Encouragement Award**
+- Accelerating error estimation by roughly identifying likely error locations in advance: [QS17](https://ipsj.ixsq.nii.ac.jp/records/2008062) (2026) **Student Encouragement Award**
 
 ## Safely designing quantum computing functionality and evaluating it quickly using supercomputers and programming
 - Proposing a safe and efficient way to describe complex quantum operations defined recursively: [QS5](https://ipsj.ixsq.nii.ac.jp/records/217628) (2022)
@@ -40,7 +40,7 @@ Below are examples of research projects we have supervised or carried out with s
 
 ## Software for developing and controlling quantum computers
 - [Qulacs](https://github.com/qulacs/qulacs) is a high-performance quantum circuit simulator that supports a wide range of research applications.
-- [Quration](https://github.com/quration/quration) is a toolchain for writing and compiling quantum programs and estimating their runtime and resource requirements. [QS18](https://ipsj.ixsq.nii.ac.jp/records/2010275) (2026) **Excellent Presentation Award**
+- [Quration](https://github.com/quration/quration) is a toolchain for writing and compiling quantum programs and estimating their runtime and resource requirements. [QS18](https://ipsj.ixsq.nii.ac.jp/records/2010275) (2026) **Best Presentation Award**
 - We developed software to automate the calibration and control of superconducting qubits. [Related press release (in Japanese)](https://group.ntt/jp/newsrelease/2023/03/24/230324a.html)
 
 ## Press releases and commentary (in Japanese)

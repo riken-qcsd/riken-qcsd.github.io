@@ -57,7 +57,7 @@ To realize quantum computers, a variety of quantum devices, such as superconduct
   [NJP2025](https://arxiv.org/abs/2308.08186)
 - **Evaluating the impact of coherent errors:** We proposed an efficient method to evaluate the impact of coherent rotation errors on qubits.  
   [PRL2017](https://arxiv.org/abs/1703.03671)
-- **Mitigating loss errors:** Using information available when loss-type errors occur (e.g., in photonic systems), we improved the accuracy and speed of error estimation.  
+- **Mitigating loss errors:** We improved the error threshold of a neutral-atom quantum computing architecture by incorporating information about photon loss into the decoding process.  
   [arXiv:2503.11500](https://arxiv.org/abs/2503.11500)
 
 ## System and Software Development

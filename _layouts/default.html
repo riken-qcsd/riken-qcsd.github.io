@@ -1,17 +1,32 @@
 ---
 ---
 
+{%- assign page_lang = page.lang | default: 'ja' -%}
+{%- if page_lang == 'en' -%}
+  {%- assign page_locale = 'en-US' -%}
+  {%- assign alternate_lang = 'ja' -%}
+  {%- assign alternate_url = page.url | remove_first: '/en' -%}
+{%- else -%}
+  {%- assign page_locale = 'ja-JP' -%}
+  {%- assign alternate_lang = 'en' -%}
+  {%- assign alternate_url = page.url | prepend: '/en' -%}
+{%- endif -%}
+{%- assign translation = site.pages | where: 'url', alternate_url | where: 'lang', alternate_lang | first -%}
 <!doctype html>
 {% include copyright.html %}
-<html lang="{{ page.lang | default: 'ja' }}" class="no-js">
+<html lang="{{ page_lang }}" class="no-js">
   <head>
-    {% include head.html %}
+    {% include head.html locale=page_locale %}
+    {% if translation %}
+      <link rel="alternate" hreflang="{{ page_lang }}" href="{{ page.url | absolute_url }}">
+      <link rel="alternate" hreflang="{{ translation.lang }}" href="{{ translation.url | absolute_url }}">
+    {% endif %}
     {% include head/custom.html %}
   </head>
 
   <body class="layout--{{ page.layout | default: layout.layout }}{% if page.classes or layout.classes %}{{ page.classes | default: layout.classes | join: ' ' | prepend: ' ' }}{% endif %}" dir="{% if site.rtl %}rtl{% else %}ltr{% endif %}">
     {% include_cached skip-links.html %}
-    {% include masthead.html %}
+    {% include masthead.html translation=translation %}
 
     <div class="initial-content">
       {{ content }}

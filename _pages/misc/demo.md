@@ -1,6 +1,7 @@
 ---
 title: "トポロジカル符号のエラー訂正"
 permalink: /topological_code_demo/
+lang: ja
 ---
 
 <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>

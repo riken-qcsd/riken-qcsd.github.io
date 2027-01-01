@@ -3,7 +3,11 @@
 {% assign nav = site.data.navigation.main %}
 {% if page.lang == 'en' %}
   {% assign nav = site.data.navigation_en.main %}
+  {% assign alternate_url = page.url | remove_first: '/en' %}
+{% else %}
+  {% assign alternate_url = page.url | prepend: '/en' %}
 {% endif %}
+{% assign translation = site.pages | where: 'url', alternate_url | first %}
 
 <div class="masthead">
   <div class="masthead__inner-wrap">
@@ -18,9 +22,13 @@
         </a>
         <ul class="visible-links">
           {%- for link in nav -%}
+            {%- assign link_url = link.url -%}
+            {%- if link.lang and link.lang == translation.lang -%}
+              {%- assign link_url = translation.url -%}
+            {%- endif -%}
             <li class="masthead__menu-item">
               <a
-                href="{{ link.url | relative_url }}"
+                href="{{ link_url | relative_url }}"
                 {% if link.description %} title="{{ link.description }}"{% endif %}
                 {% if link.target %} target="{{ link.target }}"{% endif %}
               >{{ link.title }}</a>

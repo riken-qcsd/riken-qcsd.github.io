@@ -1,5 +1,6 @@
 main:
   - title: "jp"
+    lang: ja
     url: /
   - title: "Top"
     url: /en/

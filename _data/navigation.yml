@@ -1,5 +1,6 @@
 main:
   - title: "English"
+    lang: en
     url: /en/
   - title: "トップ"
     url: /

@@ -6,11 +6,11 @@ lang: en
 
 ## Staff
 
-- [Yasunari Suzuki](./ysuzuki/) / Team Director / System Design For Fault-Tolerant Quantum Computers / yasunari.suzuki`--at--`riken.jp
+- [Yasunari Suzuki](./ysuzuki/) / Team Director / System Design for Fault-Tolerant Quantum Computers / yasunari.suzuki`--at--`riken.jp
 - Takashi Imoto / Postdoctoral Researcher / QLDPC Codes, Resource Estimation, Quantum Dynamics, Mathematical Physics / takashi.imoto`--at--`riken.jp
 - [Yosuke Ueno](https://yuteno.github.io/) / Research Scientist / Quantum Computer Architecture, Superconducting Digital Circuits / yosuke.ueno`--at--`riken.jp
 - [Cheng-Yun Hsieh](https://scholar.google.com/citations?user=0JeYRxAAAAAJ) / Visiting Researcher / Quantum Computer Testing Framework / cheng-yun.hsieh`--at--`riken.jp
-- [Junjie Luo](./jluo/) / Postdoctoral Researcher / Verification, Testing, And Optimization Of Quantum Compilers / junjie.luo`--at--`riken.jp
+- [Junjie Luo](./jluo/) / Postdoctoral Researcher / Verification, Testing, and Optimization of Quantum Compilers / junjie.luo`--at--`riken.jp
 
 Please replace `--at--` with `@` in the email addresses.
 

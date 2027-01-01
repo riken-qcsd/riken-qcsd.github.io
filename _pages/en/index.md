@@ -23,5 +23,6 @@ The Quantum Computer System Design Research Team is recruiting people who would 
 See [Recruitment](./recruit/) for information on open positions and how to apply. The [For Students](./student/) page features examples of student research and software projects.
 
 ## Access
-Address: W418, Research Exchange Building, RIKEN, 2-1 Hirosawa, Wako, Saitama 351-0198, Japan ([Access](https://www.riken.jp/access/wako-map/))  
+Address: W418, Research Exchange Building, RIKEN, 2-1 Hirosawa, Wako, Saitama 351-0198, Japan ([Access](https://www.riken.jp/en/access/wako-map/))
+
 Email: yasunari.suzuki`--at--`riken.jp (replace `--at--` with `@`)
